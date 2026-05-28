@@ -1,0 +1,46 @@
+@charset "utf-8";
+body footer {
+	background-color: #3D3D3D;
+	height: 108px;
+}
+.social-icons {
+	display: flex;
+	justify-content: center; 
+	align-items: center;
+	gap: 15px;
+	flex-wrap: wrap; 
+	margin-top: 4px;
+	margin-right: 0;
+	margin-left: 0;
+	margin-bottom: 20px;
+}
+
+.social-icons a {
+	width: 55px;
+	height: 55px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	border-radius: 50%;
+	color: white;
+	font-size: 26px;
+	text-decoration: none;
+	transition: 0.3s;
+	margin-top: 28px;
+}
+
+.instagram {
+    background: #E1306C;
+}
+
+.tiktok {
+	background: #DC1B1E;
+	margin-top: 28px;
+	width: 55px;
+	height: 55px;
+	display: flex;
+}
+
+.youtube {
+	background: #FF0000;
+}
